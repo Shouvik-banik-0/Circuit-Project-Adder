@@ -1,0 +1,12 @@
+Idea: Adder
+
+Description: Build a circuit that can add four individual 3 bit numbers
+and show the final output.
+
+ICs/Gates allowed to use: AND, OR, NOT, NAND, NOR, XOR,
+X-NOR.
+
+
+Sample Input-Output:
+Input: 110, Ill, 110, 100
+Output: 10111
